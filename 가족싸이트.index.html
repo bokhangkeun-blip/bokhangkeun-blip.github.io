@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>우리 가족 행복 공간</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap');
+        body { font-family: 'Noto Sans KR', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1511895426328-dc8714191300?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <!-- 내비게이션 -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-amber-700">🏠 Sweet Home</h1>
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="#home" class="hover:text-amber-600 transition">홈</a></li>
+                <li><a href="#about" class="hover:text-amber-600 transition">가족 소개</a></li>
+                <li><a href="#gallery" class="hover:text-amber-600 transition">갤러리</a></li>
+                <li><a href="#message" class="hover:text-amber-600 transition">한마디</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 히어로 섹션 -->
+    <header id="home" class="hero-bg h-screen flex items-center justify-center text-center text-white">
+        <div class="px-4">
+            <h2 class="text-5xl md:text-7xl font-bold mb-4 drop-shadow-lg">사랑하는 우리 가족</h2>
+            <p class="text-xl md:text-2xl drop-shadow-md">함께해서 더 행복한 우리의 기록들</p>
+        </div>
+    </header>
+
+    <!-- 가족 소개 -->
+    <section id="about" class="py-20 max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <h3 class="text-3xl font-bold mb-2">가족 구성원</h3>
+            <div class="w-16 h-1 bg-amber-500 mx-auto"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- 멤버 1 -->
+            <div class="bg-white p-8 rounded-2xl shadow-xl border border-stone-100 text-center">
+                <div class="w-24 h-24 bg-stone-200 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl">👨</div>
+                <h4 class="text-xl font-bold mb-2">아빠</h4>
+                <p class="text-stone-600">가족의 든든한 버팀목. 요리하는 것을 좋아해요.</p>
+            </div>
+            <!-- 멤버 2 -->
+            <div class="bg-white p-8 rounded-2xl shadow-xl border border-stone-100 text-center">
+                <div class="w-24 h-24 bg-stone-200 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl">👩</div>
+                <h4 class="text-xl font-bold mb-2">엄마</h4>
+                <p class="text-stone-600">가족의 따뜻한 중심. 여행 계획의 달인!</p>
+            </div>
+            <!-- 멤버 3 -->
+            <div class="bg-white p-8 rounded-2xl shadow-xl border border-stone-100 text-center">
+                <div class="w-24 h-24 bg-stone-200 rounded-full mx-auto mb-4 flex items-center justify-center text-3xl">👧</div>
+                <h4 class="text-xl font-bold mb-2">딸</h4>
+                <p class="text-stone-600">우리 집의 분위기 메이커. 그림 그리기를 좋아해요.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 갤러리 섹션 -->
+    <section id="gallery" class="py-20 bg-stone-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl font-bold mb-2">추억 갤러리</h3>
+                <p class="text-stone-500">지난 여름 여행의 기록</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square bg-stone-300 rounded-lg overflow-hidden group relative">
+                    <img src="https://images.unsplash.com/photo-1502086223501-7ea2443d844d?auto=format&fit=crop&w=500&q=60" alt="사진1" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="aspect-square bg-stone-300 rounded-lg overflow-hidden group relative">
+                    <img src="https://images.unsplash.com/photo-1473491573954-9969a9f244a0?auto=format&fit=crop&w=500&q=60" alt="사진2" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="aspect-square bg-stone-300 rounded-lg overflow-hidden group relative">
+                    <img src="https://images.unsplash.com/photo-1510972527921-ce0415891dd9?auto=format&fit=crop&w=500&q=60" alt="사진3" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="aspect-square bg-stone-300 rounded-lg overflow-hidden group relative">
+                    <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=500&q=60" alt="사진4" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 게시판/한마디 -->
+    <section id="message" class="py-20 max-w-3xl mx-auto px-4">
+        <div class="text-center mb-12">
+            <h3 class="text-3xl font-bold mb-2">가족 한마디</h3>
+            <p class="text-stone-500">서로에게 따뜻한 응원을 남겨주세요.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl shadow-lg mb-8">
+            <textarea id="msgInput" class="w-full p-4 border rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500" rows="3" placeholder="내용을 입력하세요..."></textarea>
+            <button onclick="addMessage()" class="mt-4 w-full bg-amber-600 text-white py-3 rounded-xl font-bold hover:bg-amber-700 transition">등록하기</button>
+        </div>
+        <div id="msgContainer" class="space-y-4">
+            <!-- 샘플 메시지 -->
+            <div class="bg-amber-50 p-4 rounded-xl border border-amber-100">
+                <p class="text-stone-800">"오늘 저녁 다 같이 치킨 먹어요! 🍗"</p>
+                <span class="text-xs text-stone-400">2024-01-29</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-stone-400 border-t">
+        <p>© 2024 우리 가족 홈페이지. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function addMessage() {
+            const input = document.getElementById('msgInput');
+            const container = document.getElementById('msgContainer');
+            
+            if (input.value.trim() === '') return;
+
+            const now = new Date();
+            const dateStr = now.toISOString().split('T')[0];
+
+            const newMsg = document.createElement('div');
+            newMsg.className = 'bg-amber-50 p-4 rounded-xl border border-amber-100 animate-fade-in-up';
+            newMsg.innerHTML = `
+                <p class="text-stone-800">"${input.value}"</p>
+                <span class="text-xs text-stone-400">${dateStr}</span>
+            `;
+
+            container.prepend(newMsg);
+            input.value = '';
+        }
+    </script>
+</body>
+</html>
